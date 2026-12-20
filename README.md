@@ -8,8 +8,10 @@ A simple C program using structures and an array of structures.
 - Displays the result of every student
 
 ## How to run
+```
 gcc main.c -o main
 ./main
+```
 
 ## Author
 Yashwit sharma
