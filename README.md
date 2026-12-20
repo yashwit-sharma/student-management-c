@@ -15,3 +15,4 @@ gcc main.c -o main
 
 ## Author
 Yashwit sharma
+<img width="518" height="752" alt="Screenshot 2026-12-20 224122" src="https://github.com/user-attachments/assets/fdaf4c94-be8c-4077-bdb2-2a2437c16db5" />
