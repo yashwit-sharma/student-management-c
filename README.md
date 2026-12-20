@@ -12,4 +12,4 @@ gcc main.c -o main
 ./main
 
 ## Author
-Your Name
+Yashwit sharma
